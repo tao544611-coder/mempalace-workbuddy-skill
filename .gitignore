@@ -1,2 +1,18 @@
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# MemPalace palace data (user-specific, not included)
 .mempalace/
